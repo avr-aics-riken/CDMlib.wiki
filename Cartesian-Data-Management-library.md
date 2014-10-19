@@ -35,9 +35,3 @@ Release
 
 - Version 0.1.0   `2014-09-17`
  - Initial release, equivalent to CIOlib-1.5.8
-
-Branch 
-------
-IntervalManager
-- from Version 1.3.8 `2013-10-12`
- - separates cio_Interval_Mngr class from cio_DFI class
