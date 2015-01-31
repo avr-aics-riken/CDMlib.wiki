@@ -30,6 +30,10 @@ Software Requirement
 
 Release
 -------
+- reset master branch to a8c040e `2015-01-31`
+ - Latest autotools version
+ - Make Cmake branch
+
 - Version 0.2.0   `2014-10-19`
  - Plot3d format
 
